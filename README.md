@@ -46,8 +46,8 @@ This is a front-end prototype only.
 React.js, Node.js with Express.js, MySQL, JWT with password hashing, Razorpay, REST API.
 
 ## Team
-- Arudra Srisanth
-- Bapathu Manohar Reddy
-- Baruvu Naga Sathish Reddy
-- Bale Kalyan
-- Bandreddy Pavan
+- Arudra Srisanth - 2025DAMBBT10113
+- Bapathu Manohar Reddy - 2025DAMBT10150
+- Baruvu Naga Sathish Reddy - 2025DAMBT10151
+- Bale Kalyan -2025DAMBT10134
+- Bandreddy Pavan - 2025DAMBT10149
