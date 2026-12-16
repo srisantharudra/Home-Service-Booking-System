@@ -42,8 +42,8 @@ This is a front-end prototype only.
 - Payment is simulated; Razorpay is not connected.
 - Login and role checks run in the browser and are **not secure** for real use.
 
-## Planned full stack (from the project report)
-React.js, Node.js with Express.js, MySQL, JWT with password hashing, Razorpay, REST API.
+## Technologies
+HTML,CSS,JavaScript
 
 ## Team
 - Arudra Srisanth - 2025DAMBT10113
